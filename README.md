@@ -163,12 +163,5 @@ Some possible improvements for future versions:
 * Add unit tests
 * Add configurable number of dice
 
-## 👨‍💻 Author
-
-**Your Name**
-
-If you found this project useful, feel free to ⭐ the repository!
-
-## 📄 License
-
-This project is open source and available for learning and personal use.
+BY 
+Praveen
